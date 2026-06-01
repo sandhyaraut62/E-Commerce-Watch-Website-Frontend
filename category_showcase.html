@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .coming-soon {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            margin: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .content {
+            padding: 2rem;
+            max-width: 800px;
+        }
+
+        .title {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, #f0f0f0, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: #b3b3b3;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
+            color: #cccccc;
+        }
+
+        .countdown {
+            font-size: 2rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 2rem;
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            animation: sparkle 1.5s infinite;
+            opacity: 0.5;
+        }
+
+        @keyframes sparkle {
+            0% {
+                transform: scale(1);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: scale(1.5);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 0.5;
+            }
+        }
+    </style>
+
+    <div class="coming-soon">
+        <div class="content">
+            <h1 class="title">Collection Showcase</h1>
+            <h2 class="subtitle">Something Extraordinary is Coming</h2>
+            <p class="description">
+                Get ready to experience our exclusive collection. We're crafting something special
+                that will redefine elegance and style. Stay tuned for an unveiling that will
+                exceed all expectations.
+            </p>
+            <div class="countdown">Coming Soon</div>
+
+            <!-- Add some sparkle effects -->
+            <div class="sparkle" style="top: 20%; left: 20%"></div>
+            <div class="sparkle" style="top: 30%; right: 25%"></div>
+            <div class="sparkle" style="bottom: 40%; left: 30%"></div>
+            <div class="sparkle" style="bottom: 30%; right: 35%"></div>
+        </div>
+    </div>
+</body>
+
+</html>

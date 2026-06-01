@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="anish_blog/code.css">
+</head>
+<style>
+  /*header*/
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #fff;
+  }
+
+  .blank-box {
+    flex: 1;
+  }
+
+  .box1 {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+  }
+
+  .box1,
+  .Current-offer {
+    margin-bottom: 20px;
+  }
+
+
+  .logo {
+    display: block;
+    margin: 0 auto;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+    border-radius: 50px;
+    height: 150px;
+    width: 150px;
+  }
+
+  .logo:hover {
+    opacity: 0.6;
+  }
+
+  .box2 {
+    display: flex;
+    justify-content: flex-end;
+    flex: 1;
+    gap: 30px;
+  }
+
+  .search_result {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+  }
+
+  .cart-quantity {
+    display: inline-block;
+    margin-left: 5px;
+    font-size: 0.85em;
+    color: #333;
+  }
+
+  button {
+    background: none;
+    border: none;
+    padding: 0;
+  }
+
+  .cart-menu {
+    color: inherit;
+    background: none;
+    text-decoration: none;
+  }
+
+  .search_result,
+  .cart-menu {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    opacity: 1;
+    transition: opacity 0.3 ease;
+  }
+
+
+
+  .search_result:hover,
+  .cart-menu:hover {
+    opacity: 0.6;
+  }
+
+  .cart-quantity {
+    text-decoration: none;
+  }
+
+  .cart-quantity span {
+    text-decoration: none !important;
+  }
+
+  /*Navigation menu*/
+
+  @font-face {
+    font-family: '';
+    src: url('./BernhardModBT-Roman.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  .navigation-list {
+    opacity: 1;
+    transition: opacity 0.3 ease;
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header,
+  .navigation-list {
+    z-index: 3;
+  }
+
+  .navigation-list :hover {
+    opacity: 1;
+  }
+
+  .navigation-list ul :hover {
+    opacity: 1;
+  }
+
+  .navigation-list a {
+    text-decoration: none;
+    color: #9d8b79;
+    font-size: 22px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+  }
+
+  .ul li {
+    margin: 10px;
+    font-family: 'BernhardMod';
+    position: relative;
+  }
+
+  .ul li :hover {
+    opacity: 0.8;
+  }
+
+  .downarrow-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    transition: transform 0.3s ease;
+  }
+
+
+
+  .ul li:hover>ul {
+    opacity: 1;
+  }
+
+  .ul li:hover .downarrow-icon {
+    transform: rotate(180deg);
+  }
+
+  .ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    list-style-type: none;
+    padding: 10px;
+    margin: 0;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+  }
+
+  .ul li:hover ul {
+    display: block;
+  }
+
+  .ul li ul li {
+    margin: 5px 0;
+  }
+
+  .ul li ul li a {
+    font-size: 18px;
+    color: #9d8b79;
+    padding: 5px 10px;
+    display: block;
+    text-decoration: none;
+    opacity: 1;
+    transition: color 0.2s ease, opacity 0.2s ease;
+  }
+
+
+  .ul li ul li a:hover {
+    color: #000;
+    opacity: 0.8;
+  }
+
+
+
+  /*footer*/
+  /* footer area styles */
+  /* upper footer section */
+  .footer-area {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    background-color: #9d8b79;
+  }
+
+  .container-alingment-center {
+    display: flex;
+    justify-content: center;
+    align-items: flex start;
+    gap: 30px;
+    max-width: 1200px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .col1-nav-menu a,
+  .Policy a {
+    text-decoration: none;
+    color: #000;
+  }
+
+
+  .col1-nav-menu,
+  .Policy,
+  .make-time,
+  .get-connected {
+    flex: 1;
+    padding: 20px;
+  }
+
+
+  .social-icon-img img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .col1-nav-menu h3 {
+    color: black !important;
+  }
+
+  .col1-nav-menu h3,
+  .Policy h3,
+  .make-time h3,
+  .get-connected h3 {
+    color: black !important;
+  }
+
+
+  ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+
+
+  .footer-area {
+    background-color: #9d8b79;
+    padding: 20px 0;
+  }
+
+
+  ul li {
+    margin-bottom: 10px;
+  }
+
+
+  h3 {
+    margin-bottom: 10px;
+  }
+
+  .get-connected ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .get-connected .social-icon-img {
+    margin-right: 10px;
+  }
+
+  .children,
+  .children p {
+    color: #000;
+  }
+
+  /*lower footer section*/
+
+  .link-menu-payment {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 190px;
+    margin-top: 20px;
+  }
+
+  .payment-card-section ul.payment-card {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+  }
+
+  .payment-card-section ul.payment-card li img {
+    height: 40px;
+    width: 40px;
+    object-fit: contain;
+  }
+
+  .font-copyright {
+    margin: 0;
+    font-size: 20px;
+    color: #423f3f;
+    display: flex;
+  }
+</style>
+
+<body>
+  <div class="header">
+    <div class="header-top">
+      <div class="box1">
+        <a href="Home Page.html" itemprop="url" class="Site-logo">
+          <img src="/icons/LUNA saka BLACK and White.png" class="logo" />
+        </a>
+      </div>
+
+      <div class="navigation-list">
+        <ul class="ul">
+          <li><a class="active" href="Home Page.html">Home</a></li>
+          <li class="dropdown-parent">
+            <a href="staar.html">Our Shop
+              <span class="downarrow-icon">
+              </span>
+            </a>
+            <ul>
+              <li><a href="staar.html">For Men</a></li>
+              <li><a href="staar.html">Unisex</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="staar.html">Ladies<span class="downarrow-icon">
+
+              </span>
+            </a>
+            <ul>
+              <li><a href="staar.html">Titan</a></li>
+              <li><a href="staar.html">Rado</a></li>
+              <li><a href="staar.html">NaviForce</a></li>
+              <li><a href="staar.html">Emporio Armani</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="policy.html">
+              FAQ & Policy
+              <span class="downarrow-icon">
+              </span>
+            </a>
+            <ul>
+              <li><a href="policy.html">Refund Policy</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="/researchpage/research.html">
+              Research
+            </a>
+          </li>
+          </li>
+          <li><a href="/Portfolio/aboutus.html">About Us</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="box2">
+        <button type="button" class="search_result" title="Search">
+          <img src="/icons/magnifying-glass.png" height="24px" width="24px">
+        </button>
+
+        <button>
+          <a href="/cart" class="cart-menu">
+            <img src="/icons/cart.png" height="24px" width="24px">
+            <span class="cart-quantity">
+              <span class="cart-item-count-quantity"></span>
+            </span>
+          </a>
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="blog-section">
+    <div class="blog-container">
+      <h2 class="blog-heading">Latest Blog Posts</h2>
+
+      <div class="blog-grid">
+        <div class="blog-card">
+          <img src="/wath stock/watchmaing.jpg" alt="Post Image" class="blog-image">
+          <h3 class="blog-title"><a href="/anish_blog/blog1.html" class="blog-link">The Art of Watchmaking: Crafting
+              Timeless
+              Pieces</a></h3>
+          <p class="blog-description">
+            Watchmaking is not just about telling time—it's about creating a piece of art. In this post, we explore
+            the intricate process that goes into crafting the perfect watch.
+          </p>
+          <a href="/anish_blog/blog1.html" class="blog-read-more">Read More</a>
+        </div>
+
+        <div class="blog-card">
+          <img src="/wath stock/elevate-style.jpg" alt="Post Image" class="blog-image">
+
+          <h3 class="blog-title"><a href="/anish_blog/blog2.html" class="blog-link">Choosing the Right Watch for Every
+              Occasion</a></h3>
+          <p class="blog-description">
+            Whether it's a formal event or casual day out, choosing the right watch can elevate your style. Read on to
+            find out how to pick the perfect watch.
+          </p>
+          <a href="/anish_blog/blog2.html" class="blog-read-more">Read More</a>
+        </div>
+
+        <div class="blog-card">
+          <img src="/wath stock/maitainwatch.jpg" alt="Post Image" class="blog-image">
+          <h3 class="blog-title"><a href="/anish_blog/blog3.html" class="blog-link">How to Care for Your Luxury
+              Watch</a></h3>
+          <p class="blog-description">
+            A luxury watch is an investment, and like any investment, it requires care and attention. In this blog, we
+            share the best practices to maintain your watch's condition.
+          </p>
+          <a href="/anish_blog/blog3.html" class="blog-read-more">Read More</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <div class="footer-area">
+    <footer class="upper-section-footer">
+      <div class="links-menu-social">
+        <div class="container-alingment-center">
+          <div class="col1-nav-menu">
+            <h3>Link</h3>
+            <ul>
+              <li class="children"><a href="Home Page.html">Home</a></li>
+              <li class="children"><a href="staar.html">Our Shop</a></li>
+              <li class="children"><a href="staar.html">Ladies</a></li>
+              <li class="children"><a href="/Portfolio/aboutus.html">About Us</a></li>
+              <li class="children"><a href="/blog.html">Blog</a></li>
+              <li class="children"><a href="/researchpage/research.html">Research</a></li>
+            </ul>
+          </div>
+          <div class="Policy">
+            <h3>Policy</h3>
+            <ul>
+              <li class="children"><a href="policy.html">Items need to be shipped back within 7 days of
+                  delivery, in
+                  the same exact watch box it arrived in.</a></li>
+              <li class="children"><a href="policy.html">Please read FAQ & policy before ordering </a></li>
+            </ul>
+          </div>
+          <div class="make-time">
+            <h3>Make Time</h3>
+            <ul>
+              <li class="children">
+                <p>3-12 weeks for normal Order & overseas to limited locations</p>
+              </li>
+              <li class="children">
+                <p>16 weeks for antique watches</p>
+              </li>
+              <li class="children">
+                <p>Rush orders available to order. please email for
+                  more information</p>
+              </li>
+            </ul>
+          </div>
+          <div class="get-connected">
+            <h3>Get connected</h3>
+            <ul>
+              <li class="social-icon-img">
+                <a href="https://www.instagram.com/kabitaaa_giri?igsh=MWhpc3Z1M2N0cmE4OQ==">
+                  <img src="icons/instagram.png" height="24px" width="24px">
+                </a>
+              </li>
+              <li class="social-icon-img">
+                <a href="https://www.facebook.com/share/1A2Csxwmqi/?mibextid=wwXIfr">
+                  <img src="icons/facebook.png" height="24px" width="24px">
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="link-menu-payment">
+        <div class="copyright">
+          <p class="font-copyright">@ 2025 Luna</p>
+
+        </div>
+        <div class="payment-card-section">
+          <p> </p>
+          <p>
+          <ul class="payment-card">
+            <li><a href="coming soon.html"><img src="icons/applepay.png" alt="apple pay"></a></li>
+            <li><a href="coming soon.html"><img src="icons/google-pay (1).png" alt="google pay"></a></li>
+            <li><a href="coming soon.html"><img src="icons/visa (1).png" alt="vise card"></a></li>
+            </p>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Art of Watchmaking: Crafting Timeless Pieces</title>
+
+    <style>
+        .blog-content {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+
+        .blog-content {
+            margin-top: 20px;
+        }
+
+        .blog-title {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .featured-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .blog-text {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .section-heading {
+            font-size: 1.8em;
+            color: #34495e;
+            margin: 30px 0 15px 0;
+        }
+
+        .highlight-box {
+            background-color: #f7f9fc;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            margin: 20px 0;
+        }
+    </style>
+    <style>
+        /*header*/
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            background-color: #fff;
+        }
+
+        .blank-box {
+            flex: 1;
+        }
+
+        .box1 {
+            display: flex;
+            justify-content: center;
+            flex: 1;
+        }
+
+        .box1,
+        .Current-offer {
+            margin-bottom: 20px;
+        }
+
+
+        .logo {
+            display: block;
+            margin: 0 auto;
+            opacity: 1;
+            transition: opacity 0.3s ease;
+            border-radius: 50px;
+            height: 150px;
+            width: 150px;
+        }
+
+        .logo:hover {
+            opacity: 0.6;
+        }
+
+        .box2 {
+            display: flex;
+            justify-content: flex-end;
+            flex: 1;
+            gap: 30px;
+        }
+
+        .search_result {
+            display: inline-flex;
+            align-items: center;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 0;
+        }
+
+        .cart-quantity {
+            display: inline-block;
+            margin-left: 5px;
+            font-size: 0.85em;
+            color: #333;
+        }
+
+        button {
+            background: none;
+            border: none;
+            padding: 0;
+        }
+
+        .cart-menu {
+            color: inherit;
+            /* Or specify the desired color */
+            background: none;
+            text-decoration: none;
+        }
+
+        .search_result,
+        .cart-menu {
+            display: inline-flex;
+            align-items: center;
+            cursor: pointer;
+            opacity: 1;
+            transition: opacity 0.3 ease;
+        }
+
+
+
+        .search_result:hover,
+        .cart-menu:hover {
+            opacity: 0.6;
+        }
+
+        .cart-quantity {
+            text-decoration: none;
+        }
+
+        .cart-quantity span {
+            text-decoration: none !important;
+        }
+
+        /*Navigation menu*/
+
+        @font-face {
+            font-family: '';
+            src: url('./BernhardModBT-Roman.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        .navigation-list {
+            opacity: 1;
+            transition: opacity 0.3 ease;
+            letter-spacing: 2px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header,
+        .navigation-list {
+            z-index: 3;
+        }
+
+        .navigation-list :hover {
+            opacity: 1;
+        }
+
+        .navigation-list ul :hover {
+            opacity: 1;
+        }
+
+        .navigation-list a {
+            text-decoration: none;
+            color: #9d8b79;
+            font-size: 22px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .ul {
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        .ul li {
+            margin: 10px;
+            font-family: 'BernhardMod';
+            position: relative;
+        }
+
+        .ul li :hover {
+            opacity: 0.8;
+        }
+
+        .downarrow-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 16px;
+            height: 16px;
+            transition: transform 0.3s ease;
+        }
+
+
+
+        .ul li:hover>ul {
+            opacity: 1;
+        }
+
+        .ul li:hover .downarrow-icon {
+            transform: rotate(180deg);
+        }
+
+        .ul li ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #fff;
+            list-style-type: none;
+            padding: 10px;
+            margin: 0;
+            border: 1px solid #ccc;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            z-index: 9999;
+        }
+
+        .ul li:hover ul {
+            display: block;
+        }
+
+        .ul li ul li {
+            margin: 5px 0;
+        }
+
+        .ul li ul li a {
+            font-size: 18px;
+            color: #9d8b79;
+            padding: 5px 10px;
+            display: block;
+            text-decoration: none;
+            opacity: 1;
+            transition: color 0.2s ease, opacity 0.2s ease;
+        }
+
+
+        .ul li ul li a:hover {
+            color: #000;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="header-top">
+            <div class="box1">
+                <a href="/" itemprop="url" class="Site-logo">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" width="180" height="180" itemprop="logo"
+                        class="Site-logo-clock">
+                        <defs>
+                            <style>
+                                .cls-1 {
+                                    fill: #b5997a;
+                                    fill-rule: evenodd;
+                                }
+                            </style>
+                        </defs>
+                        <path class="cls-1"
+                            d="M520,90a30,30,0,1,0,30,30A30,30,0,0,0,520,90Zm13.277,23.278-0.822-.823a1.008,1.008,0,0,0-.494-0.27,0.991,0.991,0,0,0-.565.042l-10.214,5.081a1,1,0,0,1-.494.053,0.987,0.987,0,0,1-.458-0.189l-13.537-10.651a1,1,0,0,0-1.306.091l-0.774.774a1,1,0,0,0-.092,1.308l12.1,15.425a4.1,4.1,0,0,0,.342.455L517,124.625l0,0a3.957,3.957,0,0,0,5.951.056l10.311-9.972A1,1,0,0,0,533.277,113.278Z"
+                            id="watch" transform="translate(-490 -90)"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="navigation-list">
+                <ul class="ul">
+                    <li><a class="active" href="/Home Page.html">Home</a></li>
+                    <li class="dropdown-parent">
+                        <a href="/staar.html">Our Shop
+                            <span class="downarrow-icon">
+                            </span>
+                        </a>
+                        <ul>
+                            <li><a href="/staar.html">For Men</a></li>
+                            <li><a href="/staar.html">Unisex</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="/staar.html">Ladies<span class="downarrow-icon">
+
+                            </span>
+                        </a>
+                        <ul>
+                            <li><a href="/staar.html">Titan</a></li>
+                            <li><a href="/staar.html">Rado</a></li>
+                            <li><a href="/staar.html">NaviForce</a></li>
+                            <li><a href="/staar.html">Emporio Armani</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">
+                            FAQ & Policy
+                            <span class="downarrow-icon">
+                            </span>
+                        </a>
+                        <ul>
+                            <li><a href="#">Refund Policy</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="/researchpage/research.html">
+                            Research
+                        </a>
+                    </li>
+                    <li><a href="/Portfolio/aboutus.html">About Us</a></li>
+                    <li><a href="/blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="box2">
+                <button type="button" class="search_result" title="Search">
+                    <img src="/icons/magnifying-glass.png" height="24px" width="24px">
+                </button>
+
+                <button>
+                    <a href="/cart" class="cart-menu">
+                        <img src="/icons/cart.png" height="24px" width="24px">
+                        <span class="cart-quantity">
+                            <span class="cart-item-count-quantity"></span>
+                        </span>
+                    </a>
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <body>
+        <article class="blog-content">
+            <h1 class="blog-title">The Art of Watchmaking: Crafting Timeless Pieces</h1>
+
+            <img src="/wath stock/watchmaing.jpg" alt="Watchmaking Craftsmanship" class="featured-image" />
+            <img src="/wath stock/watch-making-2.jpg" alt="Watchmaking Craftsmanship" class="featured-image" />
+
+            <p class="blog-text">
+                In the realm of luxury craftsmanship, few pursuits command as much respect and admiration as the art of
+                watchmaking. This centuries-old tradition combines precision engineering with artistic excellence,
+                resulting in timepieces that are both functional tools and works of art.
+            </p>
+
+            <h2 class="section-heading">The Foundation of Watchmaking</h2>
+            <p class="blog-text">
+                At its core, watchmaking is about understanding the intricate relationship between time and mechanical
+                motion. Each timepiece consists of hundreds of tiny components, each manufactured to tolerances measured
+                in microns. The mastery of these elements requires years of dedicated study and practice.
+            </p>
+
+            <div class="highlight-box">
+                <p>A typical luxury mechanical watch contains between 250 and 1,000 parts, each precision-engineered to
+                    work in perfect harmony.</p>
+            </div>
+
+            <h2 class="section-heading">The Craftsman's Journey</h2>
+            <p class="blog-text">
+                Becoming a master watchmaker is a journey that spans decades. It begins with understanding the basics of
+                horology - the study of time measurement - and progresses through years of hands-on experience with
+                increasingly complex movements. Today's watchmakers combine traditional techniques with modern
+                technology, preserving the heritage of their craft while embracing innovation.
+            </p>
+
+            <h2 class="section-heading">The Art of Assembly</h2>
+            <p class="blog-text">
+                The assembly of a fine timepiece is a meticulous process that can take months to complete. Each
+                component must be carefully cleaned, polished, and adjusted. The watchmaker's steady hand and keen eye
+                ensure that every wheel, spring, and bridge is perfectly aligned and properly lubricated.
+            </p>
+
+            <h2 class="section-heading">Beyond Timekeeping</h2>
+            <p class="blog-text">
+                Modern luxury watches are more than just timekeeping devices. They are statements of personal style,
+                celebrations of engineering excellence, and investments that can appreciate in value. The finest
+                examples combine innovative complications with traditional finishing techniques, creating pieces that
+                are both technically impressive and visually stunning.
+            </p>
+
+            <div class="highlight-box">
+                <p>The term "complications" refers to any feature in a timepiece that goes beyond simple hours, minutes,
+                    and seconds. These can range from date displays to perpetual calendars and minute repeaters.</p>
+            </div>
+
+            <h2 class="section-heading">The Future of the Craft</h2>
+            <p class="blog-text">
+                As we look to the future, the art of watchmaking continues to evolve. New materials and manufacturing
+                techniques are being introduced, but the fundamental principles remain unchanged. The marriage of
+                traditional craftsmanship with modern innovation ensures that mechanical watches will continue to
+                capture imaginations for generations to come.
+            </p>
+
+            <p class="blog-text">
+                In an age of digital devices, the enduring appeal of mechanical watches speaks to our appreciation for
+                craftsmanship, precision, and the timeless beauty of human ingenuity. Each watch tells not just the
+                time, but also the story of centuries of innovation and artistry.
+            </p>
+        </article>
+    </body>
+
+</html>
+</body>
+
+</html>

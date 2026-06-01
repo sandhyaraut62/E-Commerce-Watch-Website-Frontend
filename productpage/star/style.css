@@ -1,0 +1,417 @@
+/*header*/
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: none;
+}
+
+.blank-box {
+    flex: 1;
+}
+
+.box1 {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+.box1,
+.Current-offer {
+    margin-bottom: 20px;
+}
+
+
+.logo {
+    display: block;
+    margin: 0 auto;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+    border-radius: 50px;
+    height: 150px;
+    width: 150px;
+}
+
+.logo:hover {
+    opacity: 0.6;
+}
+
+.box2 {
+    display: flex;
+    justify-content: flex-end;
+    flex: 1;
+    gap: 30px;
+}
+
+.search_result {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.cart-quantity {
+    display: inline-block;
+    margin-left: 5px;
+    font-size: 0.85em;
+    color: #333;
+}
+
+button {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.cart-menu {
+    color: inherit;
+    background: none;
+    text-decoration: none;
+}
+
+.search_result,
+.cart-menu {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    opacity: 1;
+    transition: opacity 0.3 ease;
+}
+
+
+
+.search_result:hover,
+.cart-menu:hover {
+    opacity: 0.6;
+}
+
+.cart-quantity {
+    text-decoration: none;
+}
+
+.cart-quantity span {
+    text-decoration: none !important;
+}
+
+/*Navigation menu*/
+
+@font-face {
+    font-family: '';
+    src: url('./BernhardModBT-Roman.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.navigation-list {
+    opacity: 1;
+    transition: opacity 0.3 ease;
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 1;
+}
+
+.header,
+.navigation-list {
+    z-index: 3;
+}
+
+.navigation-list :hover {
+    opacity: 1;
+}
+
+.navigation-list ul :hover {
+    opacity: 1;
+}
+
+.navigation-list a {
+    text-decoration: none;
+    color: #9d8b79;
+    font-size: 22px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.ul li {
+    margin: 10px;
+    font-family: 'BernhardMod';
+    position: relative;
+}
+
+.ul li :hover {
+    opacity: 0.8;
+}
+
+.downarrow-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    transition: transform 0.3s ease;
+}
+
+
+
+.ul li:hover>ul {
+    opacity: 1;
+}
+
+.ul li:hover .downarrow-icon {
+    transform: rotate(180deg);
+}
+
+.ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    list-style-type: none;
+    padding: 10px;
+    margin: 0;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+}
+
+.ul li:hover ul {
+    display: block;
+}
+
+.ul li ul li {
+    margin: 5px 0;
+}
+
+.ul li ul li a {
+    font-size: 18px;
+    color: #9d8b79;
+    padding: 5px 10px;
+    display: block;
+    text-decoration: none;
+    opacity: 1;
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+
+.ul li ul li a:hover {
+    color: #000;
+    opacity: 0.8;
+}
+
+/*main*/
+
+.pro-containeer h1 {
+    color: #423f3f;
+}
+
+.tag {
+    position: absolute;
+    background-color: red;
+    color: #fff;
+    border-radius: 12px;
+    letter-spacing: 1px;
+}
+
+.pro-containeer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: #F2F1F1;
+
+}
+
+.product {
+    padding: 24px;
+    width: 20%;
+    height: 370px;
+    background-color: #fff;
+    min-width: 250px;
+    border: none;
+    margin: 15px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    display: flex;
+}
+
+.product h4 {
+    color: #423f3f;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product a {
+    text-decoration: none;
+    color: azure;
+}
+
+.product-image {
+    max-width: 250px;
+    margin-right: 15px;
+    border-radius: 15px;
+}
+
+.product-info {
+    max-width: 600px;
+    text-align: center;
+}
+
+.product-info p {
+    font-weight: bold;
+    color: red;
+}
+
+.price {
+    color: #f3eeee;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.description {
+    margin: 15px 0;
+}
+
+.buy-button {
+    background-color: #366496;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+
+}
+
+.product-info h4 span {
+    color: #423f3f;
+}
+
+del {
+    color: grey;
+}
+
+.buy-button:hover {
+    background-color: #0056b3;
+}
+
+/* footer area styles */
+/* upper footer section */
+.footer-area {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    background-color: #9d8b79;
+}
+
+.container-alingment-center {
+    display: flex;
+    justify-content: center;
+    align-items: flex start;
+    gap: 30px;
+    max-width: 1200px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.col1-nav-menu a,
+.Policy a {
+    text-decoration: none;
+    color: #000;
+}
+
+
+.col1-nav-menu,
+.Policy,
+.make-time,
+.get-connected {
+    flex: 1;
+    padding: 20px;
+}
+
+
+.social-icon-img img {
+    width: 30px;
+    height: 30px;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.footer-area {
+    background-color: #9d8b79;
+    padding: 20px 0;
+}
+
+
+ul li {
+    margin-bottom: 10px;
+}
+
+
+h3 {
+    margin-bottom: 10px;
+}
+
+.get-connected ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.get-connected .social-icon-img {
+    margin-right: 10px;
+}
+
+/*lower footer section*/
+
+/* Container for copyright and payment section */
+.link-menu-payment {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 190px;
+    margin-top: 20px;
+}
+
+.payment-card-section ul.payment-card {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+}
+
+.payment-card-section ul.payment-card li img {
+    height: 40px;
+    width: 40px;
+    object-fit: contain;
+}
+
+.font-copyright {
+    margin: 0;
+    font-size: 20px;
+    color: #423f3f;
+    display: flex;
+}

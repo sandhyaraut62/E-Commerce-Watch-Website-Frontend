@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna SAKA</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js.js"></script>
+    <style>
+        .slideshow-container-section {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            max-width: 100%;
+            height: 60vh;
+        }
+
+        .flexslider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            height: 100%;
+        }
+
+
+        .slides {
+            display: flex;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            width: 100%;
+        }
+
+        .slides li {
+            min-width: 100%;
+            position: relative;
+            height: 100%;
+        }
+
+        .slides li a {
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .slides img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .overlay-text {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            text-align: left;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            width: 100px;
+            margin: 10px;
+            box-sizing: border-box;
+        }
+
+        .overlay-text a {
+            white-space: nowrap;
+            display: inline;
+            margin: -6px;
+        }
+
+        button.prev,
+        button.next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: transparent;
+            color: white;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            padding: 10px;
+            z-index: 10;
+            border-radius: 50%;
+        }
+
+        button.prev {
+            left: 10px;
+        }
+
+        button.next {
+            right: 10px;
+        }
+
+        button:hover {
+            background-color: transparent;
+        }
+    </style>
+</head>
+
+<body id="Watch-reselling" class="main-reselling">
+    <div class="header">
+        <div class="Current-offer">
+            <a href="offer.html">
+                <p>
+                    CLICK HERE FOR OUR WATCHES OFFER AT LATEST
+                </p>
+            </a>
+        </div>
+        <div class="header-top">
+            <div class="box1">
+                <a href="Home Page.html" itemprop="url" class="Site-logo">
+                    <img src="icons/LUNA saka BLACK and White.png" class="logo" />
+                </a>
+            </div>
+
+            <div class="navigation-list">
+                <ul class="ul">
+                    <li><a class="active" href="Home Page.html">Home</a></li>
+                    <li class="dropdown-parent">
+                        <a href="staar.html">Our Shop
+                            <span class="downarrow-icon">
+                            </span>
+                        </a>
+                        <ul>
+                            <li><a href="staar.html">For Men</a></li>
+                            <li><a href="staar.html">Unisex</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="staar.html">Ladies<span class="downarrow-icon">
+
+                            </span>
+                        </a>
+                        <ul>
+                            <li><a href="staar.html">Titan</a></li>
+                            <li><a href="staar.html">Rado</a></li>
+                            <li><a href="staar.html">NaviForce</a></li>
+                            <li><a href="staar.html">Emporio Armani</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="policy.html">
+                            FAQ & Policy
+                            <span class="downarrow-icon">
+                            </span>
+                        </a>
+                        <ul>
+                            <li><a href="policy.html">Refund Policy</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="researchpage/research.html">
+                            Research
+                        </a>
+                    </li>
+                    <li><a href="Portfolio/aboutus.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="box2">
+                <button type="button" class="search_result" title="Search">
+                    <img src="icons/magnifying-glass.png" height="24px" width="24px">
+                </button>
+
+                <button>
+                    <a href="coming soon.html" class="cart-menu">
+                        <img src="icons/cart.png" height="24px" width="24px">
+                        <span class="cart-quantity">
+                            <span class="cart-item-count-quantity"></span>
+                        </span>
+                    </a>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <main class="hero-section">
+        <div class="slideshow-container-section">
+            <div class="flexslider">
+                <ul class="slides">
+                    <li>
+                        <img src="wath stock/1.jpg" alt="Watch 1" class="watches-stock-f-1">
+                        <div class="overlay-text">
+                            <a href="staar.html">Shop Now</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="wath stock/3.jpg" alt="Watch 2" class="watches-stock-f-1">
+                        <div class="overlay-text">
+                            <a href="staar.html">Shop Now</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="wath stock/4.jpg" alt="Watch 3" class="watches-stock-f-1">
+                        <div class="overlay-text">
+                            <a href="staar.html">Shop Now</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="wath stock/6.jpg" alt="Watch 4" class="watches-stock-f-1">
+                        <div class="overlay-text">
+                            <a href="staar.html">Shop Now</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="wath stock/7.jpg" alt="Watch 5" class="watches-stock-f-1">
+                        <div class="overlay-text">
+                            <a href="staar.html">Shop Now</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+    </main>
+
+    <div class="Categories-showcase">
+        <h1>Categories showcase</h1>
+        <div class="categories-showcase-section">
+            <a href="category_showcase.html" class="category-card">
+                <img src="wath stock/titan.jpg" alt="Titan Watches" class="category-image">
+                <h3 class="category-name">Titan</h3>
+            </a>
+            <a href="category_showcase.html" class="category-card">
+                <img src="wath stock/Navi.jpg" alt="Navi Force Watches" class="category-image">
+                <h3 class="category-name">Navi Force</h3>
+            </a>
+            <a href="category_showcase.html" class="category-card">
+                <img src="wath stock/Rado.jpg" alt="Rado Watches" class="category-image">
+                <h3 class="category-name">Rado</h3>
+            </a>
+            <a href="category_showcase.html" class="category-card">
+                <img src="wath stock/Armani.jpg" alt="Emporio Armani Watches" class="category-image">
+                <h3 class="category-name">Emporio Armani</h3>
+            </a>
+        </div>
+    </div>
+
+    <div class="Newsletter-email">
+        <section class="NEWSLETTER-section">
+            <div class="container">
+                <div class="newsletter-announcement">
+                    <div class="Announcement">
+                        <h2>
+                            SUBSCRIBE TO OUR NEWSLETTER
+                        </h2>
+                        <p>
+                            Subscribe and get updated with our new sales offers on product authenticity.
+                        </p>
+                    </div>
+                    <div class="email-holder-input">
+                        <input id="Newsletter-email-customeremail-holder" type="email" placeholder="Enter email"
+                            name="contract[email]" autocorrect="off" autocapitalize="off">
+                        <button type="submit" class="submit-newsletter-customer" onclick="subscribeNewsletter()">
+                            <img src="icons/right-arrow.png" height="24px" width="24px">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="response-message"
+        style="display: none; text-align: center; color: #0B8457; font-size: 2rem; margin-top: 20px;">
+        <p>Your email has been added to our newsletter!</p>
+    </div>
+
+
+    <style>
+        /* Feature Product */
+        .section-p1 {
+            padding: 40px 80px;
+        }
+
+        .featured-product {
+            text-align: center;
+            margin-bottom: 40px;
+            margin-left: 11px;
+            letter-spacing: 2px;
+            color: #423f3f;
+        }
+
+        .pro-container {
+            display: flex;
+            gap: 30px;
+        }
+
+        /* Left Section */
+        .pro {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .pro img {
+            width: 100%;
+            height: 600px;
+            /* Match the height of right section */
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* Right Section */
+        .design {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .watch1 {
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .watch1 img {
+            width: 100%;
+            height: 285px;
+            /* (600px - gap) / 2 to match left image height */
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .des,
+        .des1 {
+            padding: 10px;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .des a,
+        .des1 a {
+            text-decoration: none;
+        }
+
+        h5 {
+            margin: 10px 0;
+            font-size: 14px;
+            color: #423f3f;
+        }
+
+        h4 {
+            margin: 10px 0;
+            color: #423f3f;
+        }
+
+        .des h5 {
+            font-size: 20px !important;
+
+        }
+
+
+
+        /*button*/
+
+        .button-shopnow {
+            padding: 10px 20px;
+            background-color: #b5997a;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            text-decoration: none;
+            display: inline-block;
+            /* Makes the link behave like a button */
+        }
+
+        .button-shopnow:hover {
+            background-color: #fff;
+            color: #b5997a;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .pro {
+            border: none;
+        }
+    </style>
+
+    <div id="feature" class="section-p1">
+        <h2 class="featured-product" style="font-family: BernhardMod;">FEATURED PRODUCTS</h2>
+        <div class="pro-container">
+            <!-- Left Section -->
+            <div class="pro">
+                <img src="wath stock/poed.webp" alt="Vivara Lumiere Watch">
+                <div class="des">
+                    <h5>Vivara Lumiere Watch - Louis Bellucci Steel Alloy with 32mm Diameter</h5>
+                    <h4>$20,000</h4>
+                    <a href="#" class="button-shopnow">SHOP NOW</a>
+                </div>
+            </div>
+            <!-- Right Section -->
+            <div class="design">
+                <div class="watch1">
+                    <img src="wath stock/naviforce.jpg" alt="NAVIFORCE Brand Watch">
+                    <div class="des1">
+                        <h5>NAVIFORCE Brand Quartz Watch Men Military Sport Watch</h5>
+                        <h4>$10,000</h4>
+                        <a href="#" class="button-shopnow">SHOP NOW</a>
+                    </div>
+                </div>
+                <div class="watch1">
+                    <img src="wath stock/Doxa.jpg" alt="Doxa Automatic SUB 300T Sharkhunter">
+                    <div class="des1">
+                        <h5>Doxa Automatic SUB 300T Sharkhunter</h5>
+                        <h4>$15,000</h4>
+                        <a href="#" class="button-shopnow">SHOP NOW</a>
+                    </div>
+                </div>
+                <div class="watch1">
+                    <img src="wath stock/poedagar.jpg" alt="Poedagar Green Watch">
+                    <div class="des1">
+                        <h5>Poedagar 368 Green Small Watch for Women - Leather Band Diamond Dial Luxury Wristwatch
+                        </h5>
+                        <h4>$29,000</h4>
+                        <a href="#" class="button-shopnow">SHOP NOW</a>
+                    </div>
+                </div>
+                <div class="watch1">
+                    <img src="wath stock/lige.jpg" alt="Lige Men Silicon Watch">
+                    <div class="des1">
+                        <h5>Lige Fashion Men Silicon Watch Sport Quartz Waterproof Luxury Wristwatch</h5>
+                        <h4>$30,000</h4>
+                        <a href="#" class="button-shopnow">SHOP NOW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="new-arrivals">
+        <h2 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 2rem; text-align: center; color: #423f3f;">NEW
+            ARRIVALS</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="watch 40.jpg" alt="Classic White Sneakers">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">BRONSON chronograph</h3>
+                    <p class="product-price">$99,99,980</p>
+                    <a href="staar.html" class="shop-now">Shop Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="watch 31.jpg" alt="Leather Crossbody Bag">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">BEN NEVIS 6034G 2025</h3>
+                    <p class="product-price">$59,98,150</p>
+                    <a href="staar.html" class="shop-now">Shop Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="watch 41.avif" alt="Denim Jacket">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">ROLEX OYSTER PERPETUAL</h3>
+                    <p class="product-price">$10,12,450</p>
+                    <a href="staar.html" class="shop-now">Shop Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="watch 42.webp" alt="Silver Watch">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">ROLEX LADY-DATEJUST</h3>
+                    <p class="product-price">$19,87,650</p>
+                    <a href="staar.html" class="shop-now">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-area">
+        <footer class="upper-section-footer">
+            <div class="links-menu-social">
+                <div class="container-alingment-center">
+                    <div class="col1-nav-menu">
+                        <h3>Link</h3>
+                        <ul>
+                            <li class="children"><a href="Home Page.html">Home</a></li>
+                            <li class="children"><a href="staar.html">Our Shop</a></li>
+                            <li class="children"><a href="staar.html">Ladies</a></li>
+                            <li class="children"><a href="Portfolio/aboutus.html">About Us</a></li>
+                            <li class="children"><a href="blog.html">Blog</a></li>
+                            <li class="children"><a href="researchpage/research.html">Research</a></li>
+                        </ul>
+                    </div>
+                    <div class="Policy">
+                        <h3>Policy</h3>
+                        <ul>
+                            <li class="children"><a href="policy.html">Items need to be shipped back within 7 days of
+                                    delivery, in
+                                    the same exact watch box it arrived in.</a></li>
+                            <li class="children"><a href="policy.html">Please read FAQ & policy before ordering </a></li>
+                        </ul>
+                    </div>
+                    <div class="make-time">
+                        <h3>Make Time</h3>
+                        <ul>
+                            <li class="children">
+                                <p>3-12 weeks for normal Order & overseas to limited locations</p>
+                            </li>
+                            <li class="children">
+                                <p>16 weeks for antique watches</p>
+                            </li>
+                            <li class="children">
+                                <p>Rush orders available to order. please email for
+                                    more information</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="get-connected">
+                        <h3>Get connected</h3>
+                        <ul>
+                            <li class="social-icon-img">
+                                <a href="https://www.instagram.com/kabitaaa_giri?igsh=MWhpc3Z1M2N0cmE4OQ==">
+                                    <img src="icons/instagram.png" height="24px" width="24px">
+                                </a>
+                            </li>
+                            <li class="social-icon-img">
+                                <a href="https://www.facebook.com/share/1A2Csxwmqi/?mibextid=wwXIfr">
+                                    <img src="icons/facebook.png" height="24px" width="24px">
+                                </a>
+                            </li>
+                        </ul>
+                        <b>+977 9817061924</b>
+                    </div>
+                </div>
+            </div>
+            <div class="link-menu-payment">
+                <div class="copyright">
+                    <p class="font-copyright">@ 2025 Luna</p>
+
+                </div>
+                <div class="payment-card-section">
+                    <p> </p>
+                    <p>
+                    <ul class="payment-card">
+                        <li><a href="coming soon.html"><img src="icons/applepay.png" alt="apple pay"></a></li>
+                        <li><a href="coming soon.html"><img src="icons/google-pay (1).png" alt="google pay"></a></li>
+                        <li><a href="coming soon.html"><img src="icons/visa (1).png" alt="vise card"></a></li>
+                        </p>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!--flexslider JavaScript-->
+    <script>
+        const slides = document.querySelector(".flexslider");
+        const slideItems = document.querySelectorAll(".slides li");
+        const prevButton = document.querySelector(".prev");
+        const nextButton = document.querySelector(".next");
+
+        let currentIndex = 0;
+        const totalSlides = slideItems.length;
+        let autoSlideTimer;
+
+        function updateSlidePosition() {
+            slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        function showNextSlide() {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            updateSlidePosition();
+        }
+
+        function showPrevSlide() {
+            currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+            updateSlidePosition();
+        }
+
+        function resetAutoSlide() {
+            clearInterval(autoSlideTimer);
+            startAutoSlide();
+        }
+
+        function startAutoSlide() {
+            autoSlideTimer = setInterval(showNextSlide, 3000);
+        }
+
+        nextButton.addEventListener("click", () => {
+            showNextSlide();
+            resetAutoSlide();
+        });
+
+        prevButton.addEventListener("click", () => {
+            showPrevSlide();
+            resetAutoSlide();
+        });
+
+        startAutoSlide();
+
+        function subscribeNewsletter() {
+            var email = document.getElementById("Newsletter-email-customeremail-holder").value;
+
+            if (email && validateEmail(email)) {
+                document.querySelector(".newsletter-announcement").style.display = "none";
+                var responseMessage = document.getElementById("response-message");
+                responseMessage.style.display = "block";
+                document.getElementById("Newsletter-email-customeremail-holder").value = "";
+            } else {
+                alert("Please enter a valid email address.");
+            }
+        }
+
+        function validateEmail(email) {
+            var regex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            return regex.test(email);
+        }
+
+    </script>
+
+</body>
+
+</html>
